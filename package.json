@@ -1,0 +1,11 @@
+{
+  "name": "connect-chat-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small room-based chat and WebRTC calling starter app",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
